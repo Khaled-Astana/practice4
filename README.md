@@ -13,6 +13,4 @@
 Only `size` is safe.
 
 **3.** A NumberStack has an IntList, because it only uses the list to store
-its numbers, but it must not allow everything a list allows.git add .
-git commit -m "Add answers for Task 1"
-git push
+its numbers, but it must not allow everything a list allows.
