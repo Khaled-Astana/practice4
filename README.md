@@ -1,0 +1,18 @@
+# OOP Practice 04: Stacks and Counters
+
+**Student:** Khaled R. M. Elhobe (ID 263272), D = 2
+
+## Task 1. Break it
+
+**1.** `Main.java` pushes 1, 2 and 3, then calls `stack.set(0, 99)`.
+`pop()` prints 3, 2, 99, so the bottom number changed from 1 to 99.
+
+**2.** A user of the stack should not see `add`, `get`, `set` and `removeLast`.
+`get` and `set` can read and change any number, even the bottom one.
+`add` and `removeLast` do the same as `push` and `pop`, so they are not needed.
+Only `size` is safe.
+
+**3.** A NumberStack has an IntList, because it only uses the list to store
+its numbers, but it must not allow everything a list allows.git add .
+git commit -m "Add answers for Task 1"
+git push
