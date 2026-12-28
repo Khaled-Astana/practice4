@@ -1,7 +1,7 @@
 public class LimitedCounter extends Counter {
     private final int limit;
 
-    public LimitedCounter(int start, int limit) {
+    public LimitedCounter(int    start, int limit) {
         super(start);
         this.limit = limit;
     }
@@ -9,6 +9,7 @@ public class LimitedCounter extends Counter {
     @Override
     public void increment() {
         if (getValue() < limit) {
+
             super.increment();
         }
     }

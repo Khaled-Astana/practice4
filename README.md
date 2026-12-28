@@ -42,3 +42,15 @@ Clicker works with all three counters because of polymorphism.
 The constructors run from the top: A, then B, then C.
 C has no hi(), so it uses B's hi(), which calls super.hi() (prints "a ") and then prints "b ".
 Direct superclass of C: B. Indirect superclasses: A and Object.
+
+
+## Task 6. Break it on purpose
+1. Without `super(start);`, Java adds `super()` with no arguments,
+   but Counter has no constructor without arguments.
+2. `value` is private in Counter, so LimitedCounter cannot see it.
+   It must use `getValue()`.
+3. `Increment()` is a different method from `increment()`, because Java is
+   case-sensitive. It overrides nothing, so `@Override` gives an error.
+4. An overriding method cannot have weaker access than the parent.
+   `increment()` is public in Counter, so it must stay public.
+5. 
