@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        NumberStack stack = new NumberStack();
+        NumberStack stack = new NumberStack("S", new History());
 
         stack.push(1);
         stack.push(2);

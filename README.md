@@ -21,3 +21,10 @@ NumberStack now has a private final IntList and only four public methods:
 push, pop, peek and size. Each method delegates its work to the list.
 The line `stack.set(0, 99)` no longer compiles, so I deleted it.
 
+## Task 3. Add a shared history
+NumberStack(String name, History history) keeps the name and the history.
+Every push and pop writes a message, for example "A: push 7".
+The history is created outside, so stacks A and B share it.
+
+**Predictions for Main1 (D = 2):** 7, 2, 1, B: push 40, 7, B: push 7, 5.
+The program printed the same values.
