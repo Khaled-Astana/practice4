@@ -1,8 +1,19 @@
-public class NumberStack extends IntList {
+public class NumberStack {
+    private final IntList list = new IntList();
+
     public void push(int x) {
-        add(x);
+        list.add(x);
     }
+
     public int pop() {
-        return removeLast();
+        return list.removeLast();
+    }
+
+    public int peek() {
+        return list.get(list.size() - 1);
+    }
+
+    public int size() {
+        return list.size();
     }
 }
