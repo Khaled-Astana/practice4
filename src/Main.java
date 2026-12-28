@@ -6,7 +6,7 @@ public class Main {
         stack.push(2);
         stack.push(3);
 
-        stack.set(0, 99);
+//        stack.set(0, 99);
 
         System.out.println(stack.pop());
         System.out.println(stack.pop());
