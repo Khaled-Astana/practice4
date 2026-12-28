@@ -28,3 +28,17 @@ The history is created outside, so stacks A and B share it.
 
 **Predictions for Main1 (D = 2):** 7, 2, 1, B: push 40, 7, B: push 7, 5.
 The program printed the same values.
+
+
+## Task 4. Two new counters
+StepCounter adds step on each increment(). LimitedCounter increments only
+while the value is less than the limit, using super.increment().
+Main2 (D = 2) printed: Counter: 3, StepCounter: 12, LimitedCounter: 3 of 5,
+then Counter: 8, StepCounter: 62, LimitedCounter: 5 of 5.
+Clicker works with all three counters because of polymorphism.
+
+## Task 5. Predict on paper
+`new C().hi();` prints `A B C a b`.
+The constructors run from the top: A, then B, then C.
+C has no hi(), so it uses B's hi(), which calls super.hi() (prints "a ") and then prints "b ".
+Direct superclass of C: B. Indirect superclasses: A and Object.
