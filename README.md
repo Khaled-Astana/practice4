@@ -14,3 +14,10 @@ Only `size` is safe.
 
 **3.** A NumberStack has an IntList, because it only uses the list to store
 its numbers, but it must not allow everything a list allows.
+
+
+## Task 2. Repair it with composition
+NumberStack now has a private final IntList and only four public methods:
+push, pop, peek and size. Each method delegates its work to the list.
+The line `stack.set(0, 99)` no longer compiles, so I deleted it.
+
