@@ -7,10 +7,10 @@ public class Main1 {
         a.push(D);
         a.push(D + 5);
         b.push(40);
-        System.out.println(a.peek()); // D + 5
-        System.out.println(a.size()); // 2
-        System.out.println(b.size()); // 1
-        System.out.println(h.getLast()); // B: push 40
+        System.out.println(a.peek());
+        System.out.println(a.size());
+        System.out.println(b.size());
+        System.out.println(h.getLast());
         b.push(a.pop());
         System.out.println(b.peek());
         System.out.println(h.getLast());
